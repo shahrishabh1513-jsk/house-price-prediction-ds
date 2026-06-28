@@ -1,132 +1,415 @@
-🏠 House Price Analysis using Data Science Techniques
+# 🏠 House Price Analysis using Data Science Techniques
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge"/>
+</p>
+
+<h3 align="center">
+An end-to-end Data Science project exploring residential property prices using data preprocessing, exploratory data analysis, feature engineering, and machine learning techniques.
+</h3>
+
+---
+
+# 📌 Project Overview
+
+House prices are influenced by several factors such as location, living area, construction quality, property condition, and neighborhood characteristics. Understanding these relationships is essential for buyers, sellers, investors, and real estate professionals.
+
+This project applies a complete Data Science workflow to analyze residential housing data. The project focuses on data cleaning, exploratory data analysis (EDA), feature engineering, statistical insights, and regression modeling to identify the most significant factors affecting house prices.
+
+Developed as part of the **BSc IT – Data Science Mini Project**, this repository demonstrates practical data analysis and machine learning techniques using real-world housing data.
+
+---
+
+# 🎯 Project Objectives
+
+- Analyze residential property prices using real-world housing data
+- Identify the most important price-influencing features
+- Clean and preprocess raw datasets
+- Perform comprehensive Exploratory Data Analysis (EDA)
+- Build and compare multiple regression models
+- Evaluate model performance using standard metrics
+- Generate meaningful insights for real estate analysis
+
+---
+
+# 🛠️ Tech Stack
+
+| Category | Technologies |
+|----------|--------------|
+| Programming Language | Python 3.10 |
+| Data Analysis | Pandas, NumPy |
+| Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-Learn |
+| Development Environment | Jupyter Notebook, VS Code |
+
+---
+
+# 📂 Project Structure
+
+```text
+House-Price-Analysis/
+│
+├── dataset/
+│   └── kc_house_data.csv
+│
+├── notebooks/
+│   └── House_Price_Analysis.ipynb
+│
+├── reports/
+│   └── House_Price_Analysis_Report.pdf
+│
+├── models/
+│   └── trained_model.pkl
+│
+├── images/
+│   └── visualizations/
+│
+├── requirements.txt
+│
+├── README.md
+│
+└── LICENSE
+```
+
+---
+
+# ⚙️ Data Science Workflow
+
+```text
+Raw Dataset
+     │
+     ▼
+Data Cleaning
+     │
+     ▼
+Data Preprocessing
+     │
+     ▼
+Exploratory Data Analysis
+     │
+     ▼
+Feature Engineering
+     │
+     ▼
+Model Training
+     │
+     ▼
+Model Evaluation
+     │
+     ▼
+House Price Prediction
+```
 
-📌 Project Overview
+---
 
-This project focuses on analyzing residential house price data using data science techniques to understand the key factors that influence property prices. The goal of the project is not just prediction, but data understanding, pattern discovery, and insight generation through systematic analysis.
+# 📂 Dataset Information
 
-The project follows a structured data science workflow, including data preprocessing, exploratory data analysis (EDA), feature understanding, and result interpretation.
+| Attribute | Details |
+|------------|---------|
+| Dataset | King County House Sales Dataset |
+| Source | Kaggle |
+| File Name | `kc_house_data.csv` |
+| Total Records | ~21,600 |
+| Target Variable | `price` |
 
-This project was developed as part of the BSc IT – Data Science (Mini Project).
+### Key Features
 
-🎯 Objectives
+| Feature | Description |
+|---------|-------------|
+| bedrooms | Number of bedrooms |
+| bathrooms | Number of bathrooms |
+| sqft_living | Living area (square feet) |
+| sqft_lot | Lot area |
+| floors | Number of floors |
+| waterfront | Waterfront property indicator |
+| view | Property view rating |
+| condition | Overall condition |
+| grade | Construction quality grade |
+| yr_built | Construction year |
+| yr_renovated | Renovation year |
+| zipcode | Geographic location |
+| lat, long | Latitude & Longitude |
 
-To analyze house price data and identify important price-influencing factors
+---
 
-To clean and preprocess real-world real estate data
+# 🧹 Data Preprocessing
 
-To perform Exploratory Data Analysis (EDA) using visual and statistical methods
+Several preprocessing techniques were applied to improve data quality before analysis.
 
-To understand relationships between house features such as size, location, and condition
+### Data Cleaning Steps
 
-To present meaningful insights for real estate price analysis
+- Removed duplicate records
+- Converted date fields into proper datetime format
+- Handled missing values
+- Removed inconsistent records
+- Detected and handled outliers
+- Encoded categorical variables
+- Scaled numerical features where required
+- Created additional derived features
 
-📂 Dataset Information
+---
 
-Source: Kaggle – King County House Price Dataset
+# 📊 Exploratory Data Analysis (EDA)
 
-Dataset Name: kc_house_data.csv
+EDA was performed to understand feature distributions, identify hidden trends, and analyze relationships between variables.
 
-Total Records: ~21,600
+### Analysis Performed
 
-Target Variable: price (House Sale Price)
+- Distribution plots
+- Histograms
+- Box plots
+- Scatter plots
+- Correlation heatmaps
+- Pair plots
+- Zipcode-wise price comparison
+- Geographic analysis
+- Feature correlation analysis
 
-Key Features:
+---
 
-bedrooms – Number of bedrooms
+# 📈 Key Insights
 
-bathrooms – Number of bathrooms
+### 🏡 Living Area
 
-sqft_living – Living area in square feet
+House prices increase significantly with larger living areas.
 
-sqft_lot – Lot area
+### 📍 Location
 
-floors – Number of floors
+Location (zipcode) is one of the strongest predictors of property prices.
 
-waterfront – Waterfront view indicator
+### 🌊 Waterfront
 
-view – View rating
+Waterfront properties command considerably higher prices.
 
-condition – Overall condition of the house
+### ⭐ Construction Grade
 
-grade – Construction quality grade
+Higher construction grades strongly influence market value.
 
-yr_built – Year built
+### 🔨 Renovation
 
-yr_renovated – Renovation year
+Renovated houses generally have higher selling prices.
 
-zipcode – Location
+### 🛏 Bedrooms
 
-lat, long – Geographic coordinates
+The number of bedrooms alone does not determine house prices. Overall quality and living space contribute more significantly.
 
-🧹 Data Preprocessing
+---
 
-The following preprocessing steps were performed:
+# 🔧 Feature Engineering
 
-Removal of duplicate records
+The following engineered features were used:
 
-Conversion of date fields into proper datetime format
+- House Age
+- Renovation Age
+- Total Living Area
+- Location Encoding
+- Property Quality Indicators
+- Feature Scaling
+- Train-Test Split
 
-Handling missing values using appropriate methods
+---
 
-Removal of invalid or inconsistent data entries
+# 🤖 Machine Learning Models
 
-Feature transformation and scaling where required
+The following regression algorithms were evaluated.
 
-Encoding of categorical features such as location
+| Model | Performance |
+|--------|-------------|
+| Linear Regression | Baseline Model |
+| Decision Tree Regressor | Moderate Accuracy |
+| Random Forest Regressor | ⭐ Best Performance |
 
-📊 Exploratory Data Analysis (EDA)
+---
 
-EDA was conducted to understand the data distribution and relationships between variables.
+# 🏆 Selected Model
 
-Analysis Techniques Used:
+## Random Forest Regressor
 
-Distribution analysis of prices and numerical features
+The Random Forest model delivered the best performance because it:
 
-Box plots to study the effect of bedrooms, bathrooms, and floors on price
+- Captures nonlinear feature relationships
+- Reduces overfitting through ensemble learning
+- Produces stable predictions
+- Achieved the highest prediction accuracy
 
-Scatter plots to analyze relationships such as living area vs price
+---
 
-Correlation heatmaps to identify strong feature relationships
+# 📈 Evaluation Metrics
 
-Location-based price comparison using zipcode analysis
+The models were evaluated using:
 
-Key Observations:
+- Mean Absolute Error (MAE)
+- Mean Squared Error (MSE)
+- Root Mean Squared Error (RMSE)
+- R² Score
 
-House price strongly increases with living area size
+---
 
-Waterfront properties have significantly higher prices
+# 📊 Major Findings
 
-Renovated houses generally have higher value
+- Living area is the strongest predictor of house prices.
+- Construction quality has a significant impact on pricing.
+- Geographic location greatly affects market value.
+- Waterfront properties are consistently more expensive.
+- Renovated homes command premium prices.
+- Data preprocessing significantly improves analytical performance.
+- Ensemble learning models outperform basic regression algorithms.
 
-Location (zipcode) is one of the strongest price influencers
+---
 
-Bedrooms alone do not determine price — quality and size matter more
+# 🚀 Features
 
-🧠 Models / Analysis Approach
+- ✔ Data Cleaning
+- ✔ Data Preprocessing
+- ✔ Exploratory Data Analysis
+- ✔ Feature Engineering
+- ✔ Statistical Analysis
+- ✔ Correlation Analysis
+- ✔ Machine Learning Models
+- ✔ Model Comparison
+- ✔ Performance Evaluation
+- ✔ Price Prediction
 
-Multiple statistical and data analysis techniques were applied to understand pricing behavior.
-Different regression and ensemble-based approaches were evaluated to compare performance and insights.
+---
 
-Model evaluation was done using:
+# 📷 Workflow Summary
 
-RMSE (Root Mean Square Error)
+```text
+House Features
 
-R² Score
+Bedrooms
+Bathrooms
+Living Area
+Location
+Condition
+Grade
+Year Built
 
-The analysis showed that ensemble-based approaches handled complex feature relationships more effectively.
+        │
 
-📈 Results & Insights
+        ▼
 
-House size, construction grade, and location play a major role in pricing
+Machine Learning Pipeline
 
-Renovation history adds noticeable value to properties
+        │
 
-Simple feature count (like bedrooms) is less effective without contextual features
+        ▼
 
-Data preprocessing and EDA significantly improve understanding and results
+Predicted House Price
+```
 
-🏁 Conclusion
+---
 
-This project demonstrates the complete data science lifecycle for analyzing house prices. Through proper data cleaning, preprocessing, and exploratory analysis, meaningful insights were extracted from real-world real estate data.
+# 📁 Repository Resources
 
-The project highlights how data-driven analysis can assist buyers, sellers, and analysts in understanding property valuation trends and making informed decisions.
+| Resource | Description |
+|-----------|-------------|
+| 📄 Project Report | Detailed methodology and analysis |
+| 📒 Jupyter Notebook | Complete source code |
+| 📊 Dataset | Housing dataset |
+| 🤖 Trained Model | Saved Machine Learning model |
+
+---
+
+# 💻 Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/shahrishabh1513-jsk/House-Price-Analysis.git
+```
+
+Navigate to the project directory
+
+```bash
+cd House-Price-Analysis
+```
+
+Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+---
+
+# 📚 Learning Outcomes
+
+This project demonstrates practical applications of:
+
+- Data Cleaning
+- Data Preprocessing
+- Exploratory Data Analysis
+- Feature Engineering
+- Regression Analysis
+- Machine Learning
+- Data Visualization
+- Model Evaluation
+- End-to-End Data Science Workflow
+
+---
+
+# 🚀 Future Improvements
+
+- Deploy the project using Streamlit
+- Build a Flask REST API
+- Hyperparameter tuning
+- XGBoost implementation
+- LightGBM implementation
+- Interactive dashboards
+- Real-time housing market integration
+- Cloud deployment
+
+---
+
+# 🏁 Conclusion
+
+This project demonstrates the complete Data Science lifecycle for analyzing residential property prices. Through systematic preprocessing, exploratory analysis, feature engineering, and regression modeling, meaningful insights were extracted from real-world housing data.
+
+The findings reveal that factors such as **living area, construction quality, location, waterfront access, and renovation history** play a significant role in determining property values. The project highlights how data-driven analysis can support buyers, sellers, investors, and real estate analysts in making informed decisions.
+
+---
+
+# 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/shahrishabh1513-jsk">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/rishabh-alpeshabhai-shah-91b9072a6/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+# ⭐ Support
+
+If you found this project helpful:
+
+- ⭐ Star this repository
+- 🍴 Fork the project
+- 🤝 Contribute improvements
+- 💡 Share your feedback
+
+---
+
+<p align="center">
+
+### 🏠 Data Science • Machine Learning • Real Estate Analytics
+
+**Made with ❤️ by Rishabh A. Shah**
+
+</p>
