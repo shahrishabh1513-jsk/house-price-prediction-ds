@@ -1,415 +1,263 @@
-# 🏠 House Price Analysis using Data Science Techniques
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EE0979,100:FF6A00&height=190&section=header&text=House%20Price%20Prediction&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=A%20Data%20Science%20Mini%20Project%20on%20Real%20Estate%20Valuation&descAlignY=65&descSize=15"/>
 
-<h3 align="center">
-An end-to-end Data Science project exploring residential property prices using data preprocessing, exploratory data analysis, feature engineering, and machine learning techniques.
-</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FF6A00&center=true&vCenter=true&width=700&lines=Predicting+House+Prices+with+ML;EDA+%2B+Feature+Engineering+%2B+Regression;Built+with+Python%2C+Pandas+%26+Scikit-Learn;IT181+Data+Science+Mini+Project" alt="Typing SVG" />
 
----
+<br/>
 
-# 📌 Project Overview
+<a href="https://github.com/shahrishabh1513-jsk/house-price-prediction-ds/blob/main/RISHABH_SHAH_MINI_PROJECT_IT181_DS.pdf"><img src="https://img.shields.io/badge/📄_PROJECT_REPORT-EE0979?style=for-the-badge&logoColor=white"/></a>
+<a href="https://github.com/shahrishabh1513-jsk/house-price-prediction-ds"><img src="https://img.shields.io/badge/📂_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/shahrishabh1513-jsk/house-price-prediction-ds"><img src="https://img.shields.io/badge/⭐_STAR_REPO-FF6A00?style=for-the-badge&logoColor=white"/></a>
 
-House prices are influenced by several factors such as location, living area, construction quality, property condition, and neighborhood characteristics. Understanding these relationships is essential for buyers, sellers, investors, and real estate professionals.
+<br/><br/>
 
-This project applies a complete Data Science workflow to analyze residential housing data. The project focuses on data cleaning, exploratory data analysis (EDA), feature engineering, statistical insights, and regression modeling to identify the most significant factors affecting house prices.
+<img src="https://img.shields.io/badge/Python-EE0979?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-F4547A?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-FA6A44?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-FF6A00?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square"/>
 
-Developed as part of the **BSc IT – Data Science Mini Project**, this repository demonstrates practical data analysis and machine learning techniques using real-world housing data.
+</div>
 
----
+<br/>
 
-# 🎯 Project Objectives
+<table align="center">
+<tr>
+<td align="center" width="25%"><sub>PROJECT TYPE</sub><br><b>Regression</b></td>
+<td align="center" width="25%"><sub>COURSE</sub><br><b>IT181 · Data Science</b></td>
+<td align="center" width="25%"><sub>LANGUAGE</sub><br><b>Python</b></td>
+<td align="center" width="25%"><sub>DELIVERABLE</sub><br><b>Full PDF Report</b></td>
+</tr>
+</table>
 
-- Analyze residential property prices using real-world housing data
-- Identify the most important price-influencing features
-- Clean and preprocess raw datasets
-- Perform comprehensive Exploratory Data Analysis (EDA)
-- Build and compare multiple regression models
-- Evaluate model performance using standard metrics
-- Generate meaningful insights for real estate analysis
+<div align="center">
 
----
+[Preview](#-preview) · [Overview](#-project-overview) · [Objectives](#-objectives) · [Tech Stack](#️-tech-stack) · [Workflow](#️-workflow) · [EDA](#-exploratory-data-analysis) · [Models](#-models) · [Installation](#-installation) · [Connect](#-connect)
 
-# 🛠️ Tech Stack
+</div>
 
-| Category | Technologies |
-|----------|--------------|
-| Programming Language | Python 3.10 |
-| Data Analysis | Pandas, NumPy |
-| Visualization | Matplotlib, Seaborn |
-| Machine Learning | Scikit-Learn |
-| Development Environment | Jupyter Notebook, VS Code |
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:EE0979,100:FF6A00&height=3&section=header"/></div>
 
----
+## 🔍 Preview
 
-# 📂 Project Structure
+<div align="center">
 
-```text
-House-Price-Analysis/
+<a href="https://github.com/shahrishabh1513-jsk/house-price-prediction-ds" target="_blank">
+<img src="https://opengraph.githubassets.com/1/shahrishabh1513-jsk/house-price-prediction-ds" alt="House Price Prediction Preview" width="85%" style="border-radius:12px; box-shadow: 0 8px 24px rgba(0,0,0,0.2);"/>
+</a>
+
+<sub>👆 Click to open the repository on GitHub</sub>
+
+<br/><br/>
+
+<a href="https://github.com/shahrishabh1513-jsk/house-price-prediction-ds/blob/main/RISHABH_SHAH_MINI_PROJECT_IT181_DS.pdf"><img src="https://img.shields.io/badge/📄_Read_The_Full_Report-EE0979?style=for-the-badge&logoColor=white"/></a>
+
+</div>
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6A00,100:EE0979&height=3&section=header"/></div>
+
+## 📌 Project Overview
+
+Housing prices depend on a mix of measurable features — location, area, number of rooms, age of the property, amenities, and market trends. This project applies a **Data Science / Machine Learning workflow** to predict house prices from historical housing data, covering **data cleaning, exploratory data analysis, feature engineering, regression modeling, and evaluation.**
+
+Built as a **mini project for IT181 (Data Science)**, it demonstrates the complete lifecycle of a supervised regression problem — from raw data to a working predictive model.
+
+<div align="center">
+
+| | |
+|---|---|
+| 🏠 **Domain** | Real Estate · Regression Problem |
+| 🧠 **Approach** | Supervised Machine Learning |
+| 📊 **Focus** | EDA, Feature Engineering & Model Evaluation |
+| 📄 **Deliverable** | Documented PDF report + Jupyter notebook |
+
+</div>
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:EE0979,100:FF6A00&height=3&section=header"/></div>
+
+## 🎯 Objectives
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**What this project does**
+- 🔮 Predicts house sale prices from property features
+- 📊 Explores relationships between price and key variables
+- 🔧 Cleans and prepares raw housing data for modeling
+
+</td>
+<td width="50%" valign="top">
+
+**What it aims to prove**
+- ⚖️ Compares regression algorithms on real-world data
+- 🏆 Identifies the best-performing model
+- 📈 Evaluates prediction accuracy using standard metrics
+
+</td>
+</tr>
+</table>
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6A00,100:EE0979&height=3&section=header"/></div>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+| Category | Technology | Purpose |
+|:---:|:---:|:---|
+| **Language** | ![Python](https://img.shields.io/badge/-Python-EE0979?style=flat-square&logo=python&logoColor=white) | Core programming language |
+| **Data Handling** | ![Pandas](https://img.shields.io/badge/-Pandas-F4547A?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-FA6A44?style=flat-square&logo=numpy&logoColor=white) | Data cleaning & manipulation |
+| **Visualization** | ![Matplotlib](https://img.shields.io/badge/-Matplotlib-FF6A00?style=flat-square) | Charts & EDA visuals |
+| **Machine Learning** | ![Sklearn](https://img.shields.io/badge/-Scikit--Learn-EE0979?style=flat-square&logo=scikitlearn&logoColor=white) | Model training & evaluation |
+| **Environment** | ![Jupyter](https://img.shields.io/badge/-Jupyter-FF6A00?style=flat-square&logo=jupyter&logoColor=white) | Notebook-based experimentation |
+
+</div>
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:EE0979,100:FF6A00&height=3&section=header"/></div>
+
+## 📂 Project Structure
+
+<details>
+<summary><b>Click to expand the folder structure 📁</b></summary>
+
+```bash
+house-price-prediction-ds/
 │
 ├── dataset/
-│   └── kc_house_data.csv
+│   └── housing_data.csv                       # Raw housing dataset
 │
 ├── notebooks/
-│   └── House_Price_Analysis.ipynb
+│   └── house_price_prediction.ipynb             # Full source code
 │
-├── reports/
-│   └── House_Price_Analysis_Report.pdf
+├── report/
+│   └── RISHABH_SHAH_MINI_PROJECT_IT181_DS.pdf     # Complete project report
 │
 ├── models/
-│   └── trained_model.pkl
+│   └── trained_model.pkl                            # Saved best model
 │
-├── images/
-│   └── visualizations/
-│
-├── requirements.txt
-│
-├── README.md
-│
+├── requirements.txt                                    # Dependencies
+├── README.md                                              # Documentation
 └── LICENSE
 ```
 
----
-
-# ⚙️ Data Science Workflow
-
-```text
-Raw Dataset
-     │
-     ▼
-Data Cleaning
-     │
-     ▼
-Data Preprocessing
-     │
-     ▼
-Exploratory Data Analysis
-     │
-     ▼
-Feature Engineering
-     │
-     ▼
-Model Training
-     │
-     ▼
-Model Evaluation
-     │
-     ▼
-House Price Prediction
-```
+</details>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6A00,100:EE0979&height=3&section=header"/></div>
 
-# 📂 Dataset Information
+## ⚙️ Workflow
 
-| Attribute | Details |
-|------------|---------|
-| Dataset | King County House Sales Dataset |
-| Source | Kaggle |
-| File Name | `kc_house_data.csv` |
-| Total Records | ~21,600 |
-| Target Variable | `price` |
+<div align="center">
 
-### Key Features
+**Raw Dataset** → **Data Cleaning** → **EDA** → **Feature Engineering** → **Train-Test Split** → **Model Training** → **Evaluation** → **Price Prediction 🎯**
 
-| Feature | Description |
-|---------|-------------|
-| bedrooms | Number of bedrooms |
-| bathrooms | Number of bathrooms |
-| sqft_living | Living area (square feet) |
-| sqft_lot | Lot area |
-| floors | Number of floors |
-| waterfront | Waterfront property indicator |
-| view | Property view rating |
-| condition | Overall condition |
-| grade | Construction quality grade |
-| yr_built | Construction year |
-| yr_renovated | Renovation year |
-| zipcode | Geographic location |
-| lat, long | Latitude & Longitude |
+</div>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:EE0979,100:FF6A00&height=3&section=header"/></div>
 
-# 🧹 Data Preprocessing
+## 📊 Exploratory Data Analysis
 
-Several preprocessing techniques were applied to improve data quality before analysis.
+EDA was performed to understand how each feature relates to the final sale price before modeling.
 
-### Data Cleaning Steps
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Removed duplicate records
-- Converted date fields into proper datetime format
-- Handled missing values
-- Removed inconsistent records
-- Detected and handled outliers
-- Encoded categorical variables
-- Scaled numerical features where required
-- Created additional derived features
+**Typical relationships explored**
+- Correlation between area/size and price
+- Impact of number of rooms/bedrooms on price
+- Effect of location/neighborhood on valuation
 
----
+</td>
+<td width="50%" valign="top">
 
-# 📊 Exploratory Data Analysis (EDA)
+**Data preparation performed**
+- Missing value treatment
+- Outlier detection & handling
+- Encoding categorical variables
+- Feature scaling before model training
 
-EDA was performed to understand feature distributions, identify hidden trends, and analyze relationships between variables.
+</td>
+</tr>
+</table>
 
-### Analysis Performed
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6A00,100:EE0979&height=3&section=header"/></div>
 
-- Distribution plots
-- Histograms
-- Box plots
-- Scatter plots
-- Correlation heatmaps
-- Pair plots
-- Zipcode-wise price comparison
-- Geographic analysis
-- Feature correlation analysis
+## 🤖 Models
 
----
+Multiple regression approaches were trained and compared to identify the best-fitting model for this dataset, with performance assessed using standard regression metrics.
 
-# 📈 Key Insights
+**📈 Evaluated using:** Mean Absolute Error (MAE) · Mean Squared Error (MSE) · Root Mean Squared Error (RMSE) · R² Score
 
-### 🏡 Living Area
+> 📄 For exact algorithms used and detailed results, see the [full project report](https://github.com/shahrishabh1513-jsk/house-price-prediction-ds/blob/main/RISHABH_SHAH_MINI_PROJECT_IT181_DS.pdf).
 
-House prices increase significantly with larger living areas.
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:EE0979,100:FF6A00&height=3&section=header"/></div>
 
-### 📍 Location
+## 🚀 Features
 
-Location (zipcode) is one of the strongest predictors of property prices.
+<div align="center">
 
-### 🌊 Waterfront
+`✅ Data Cleaning Pipeline`  `✅ Exploratory Data Analysis`  `✅ Feature Engineering`
+`✅ Regression Modeling`  `✅ Model Evaluation`  `✅ Documented Report`
 
-Waterfront properties command considerably higher prices.
+</div>
 
-### ⭐ Construction Grade
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6A00,100:EE0979&height=3&section=header"/></div>
 
-Higher construction grades strongly influence market value.
-
-### 🔨 Renovation
-
-Renovated houses generally have higher selling prices.
-
-### 🛏 Bedrooms
-
-The number of bedrooms alone does not determine house prices. Overall quality and living space contribute more significantly.
-
----
-
-# 🔧 Feature Engineering
-
-The following engineered features were used:
-
-- House Age
-- Renovation Age
-- Total Living Area
-- Location Encoding
-- Property Quality Indicators
-- Feature Scaling
-- Train-Test Split
-
----
-
-# 🤖 Machine Learning Models
-
-The following regression algorithms were evaluated.
-
-| Model | Performance |
-|--------|-------------|
-| Linear Regression | Baseline Model |
-| Decision Tree Regressor | Moderate Accuracy |
-| Random Forest Regressor | ⭐ Best Performance |
-
----
-
-# 🏆 Selected Model
-
-## Random Forest Regressor
-
-The Random Forest model delivered the best performance because it:
-
-- Captures nonlinear feature relationships
-- Reduces overfitting through ensemble learning
-- Produces stable predictions
-- Achieved the highest prediction accuracy
-
----
-
-# 📈 Evaluation Metrics
-
-The models were evaluated using:
-
-- Mean Absolute Error (MAE)
-- Mean Squared Error (MSE)
-- Root Mean Squared Error (RMSE)
-- R² Score
-
----
-
-# 📊 Major Findings
-
-- Living area is the strongest predictor of house prices.
-- Construction quality has a significant impact on pricing.
-- Geographic location greatly affects market value.
-- Waterfront properties are consistently more expensive.
-- Renovated homes command premium prices.
-- Data preprocessing significantly improves analytical performance.
-- Ensemble learning models outperform basic regression algorithms.
-
----
-
-# 🚀 Features
-
-- ✔ Data Cleaning
-- ✔ Data Preprocessing
-- ✔ Exploratory Data Analysis
-- ✔ Feature Engineering
-- ✔ Statistical Analysis
-- ✔ Correlation Analysis
-- ✔ Machine Learning Models
-- ✔ Model Comparison
-- ✔ Performance Evaluation
-- ✔ Price Prediction
-
----
-
-# 📷 Workflow Summary
-
-```text
-House Features
-
-Bedrooms
-Bathrooms
-Living Area
-Location
-Condition
-Grade
-Year Built
-
-        │
-
-        ▼
-
-Machine Learning Pipeline
-
-        │
-
-        ▼
-
-Predicted House Price
-```
-
----
-
-# 📁 Repository Resources
-
-| Resource | Description |
-|-----------|-------------|
-| 📄 Project Report | Detailed methodology and analysis |
-| 📒 Jupyter Notebook | Complete source code |
-| 📊 Dataset | Housing dataset |
-| 🤖 Trained Model | Saved Machine Learning model |
-
----
-
-# 💻 Installation
-
-Clone the repository
+## 💻 Installation
 
 ```bash
-git clone https://github.com/shahrishabh1513-jsk/House-Price-Analysis.git
-```
+# 1️⃣ Clone the repository
+git clone https://github.com/shahrishabh1513-jsk/house-price-prediction-ds.git
 
-Navigate to the project directory
+# 2️⃣ Move into the project folder
+cd house-price-prediction-ds
 
-```bash
-cd House-Price-Analysis
-```
-
-Install dependencies
-
-```bash
+# 3️⃣ Install dependencies
 pip install -r requirements.txt
-```
 
-Launch Jupyter Notebook
-
-```bash
+# 4️⃣ Launch Jupyter Notebook
 jupyter notebook
 ```
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:EE0979,100:FF6A00&height=3&section=header"/></div>
 
-# 📚 Learning Outcomes
+## 📌 Future Improvements
 
-This project demonstrates practical applications of:
+- [ ] 🌐 Streamlit / web-based prediction interface
+- [ ] 🎛️ Hyperparameter tuning for better accuracy
+- [ ] ⚡ Advanced ensemble models (XGBoost, LightGBM)
+- [ ] 📊 Interactive EDA dashboard
+- [ ] ☁️ Cloud deployment
 
-- Data Cleaning
-- Data Preprocessing
-- Exploratory Data Analysis
-- Feature Engineering
-- Regression Analysis
-- Machine Learning
-- Data Visualization
-- Model Evaluation
-- End-to-End Data Science Workflow
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6A00,100:EE0979&height=3&section=header"/></div>
 
----
+## 🤝 Connect
 
-# 🚀 Future Improvements
+<div align="center">
 
-- Deploy the project using Streamlit
-- Build a Flask REST API
-- Hyperparameter tuning
-- XGBoost implementation
-- LightGBM implementation
-- Interactive dashboards
-- Real-time housing market integration
-- Cloud deployment
+**Rishabh Alpeshabhai Shah**
+
+<a href="https://rishabh-shah-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-EE0979?style=for-the-badge&logo=netlify&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/rishabh-alpeshabhai-shah-91b9072a6/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:shahrishu1515@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/shahrishabh1513-jsk"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</div>
 
 ---
 
-# 🏁 Conclusion
+<div align="center">
 
-This project demonstrates the complete Data Science lifecycle for analyzing residential property prices. Through systematic preprocessing, exploratory analysis, feature engineering, and regression modeling, meaningful insights were extracted from real-world housing data.
+### ⭐ If you found this project useful, consider giving it a star!
 
-The findings reveal that factors such as **living area, construction quality, location, waterfront access, and renovation history** play a significant role in determining property values. The project highlights how data-driven analysis can support buyers, sellers, investors, and real estate analysts in making informed decisions.
+<img src="https://komarev.com/ghpvc/?username=house-price-prediction-ds&label=Repo%20Views&color=FF6A00&style=for-the-badge" alt="Repo Views" />
 
----
+<br/>
 
-# 🤝 Connect With Me
+<sub>Built with Python & Machine Learning — Rishabh A. Shah</sub>
 
-<p align="center">
-  <a href="https://github.com/shahrishabh1513-jsk">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6A00,100:EE0979&height=120&section=footer"/>
 
-  <a href="https://www.linkedin.com/in/rishabh-alpeshabhai-shah-91b9072a6/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
----
-
-# ⭐ Support
-
-If you found this project helpful:
-
-- ⭐ Star this repository
-- 🍴 Fork the project
-- 🤝 Contribute improvements
-- 💡 Share your feedback
-
----
-
-<p align="center">
-
-### 🏠 Data Science • Machine Learning • Real Estate Analytics
-
-**Made with ❤️ by Rishabh A. Shah**
-
-</p>
+</div>
